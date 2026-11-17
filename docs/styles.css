@@ -75,12 +75,15 @@ body::before {
   border-bottom: 1px solid rgba(13, 79, 92, 0.2);
   gap: 0.25rem;
   flex-wrap: wrap;
+  max-width: 72ch;
+  margin-inline: auto;
 }
 
 #quarto-document-content .panel-tabset .nav-tabs .nav-link {
   border: 1px solid transparent;
-  border-radius: 999px;
-  padding: 0.4rem 1rem;
+  border-radius: 0;
+  padding: 0.55rem 1.35rem;
+  font-size: 1.05rem;
   color: #444;
 }
 
@@ -146,12 +149,20 @@ body::before {
 }
 
 /* Video hero (index.qmd) */
+@media (min-width: 769px) {
+  body.home-page #quarto-content.page-columns > main.content {
+    grid-column: screen-start / screen-end;
+  }
+}
+
 .video-hero {
   position: relative;
   width: 100%;
-  max-width: 95%;
+  max-width: none;
   margin: 0 auto 2rem;
-  padding-bottom: 50%;
+  padding-bottom: 0;
+  aspect-ratio: 16 / 9;
+  height: auto;
   overflow: hidden;
   background: #000;
 }
@@ -189,8 +200,8 @@ body::before {
   #quarto-document-content .panel-tabset .nav-tabs .nav-link {
     width: 100%;
     text-align: center;
-    padding: 0.4rem 0.35rem;
-    font-size: 0.82rem;
+    padding: 0.5rem 0.4rem;
+    font-size: 0.9rem;
     white-space: nowrap;
   }
 }

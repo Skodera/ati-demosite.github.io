@@ -14,7 +14,7 @@ website:
       - href: Time_series.qmd
         text: LTER Time Series
       - href: https://moorea-surveys.community.guardianconnector.net/
-        text: Acoustic Dashboard
+        text: Acoustic Dashboard (Locked)
         target: "_blank"
       - href: Data_repository.qmd
         text: Repository
